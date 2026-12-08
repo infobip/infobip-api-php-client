@@ -33,7 +33,7 @@
         "ext-curl": "*",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "guzzlehttp/guzzle": "~7.0",
+        "guzzlehttp/guzzle": "~7.0 || ^8.0",
         "symfony/validator": "^7.0",
         "symfony/serializer": "^7.0",
         "symfony/property-access": "^7.0",
