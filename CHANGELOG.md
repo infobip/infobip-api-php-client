@@ -2,6 +2,12 @@
 
 All notable changes to the library will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+* Allow `guzzlehttp/guzzle` 8 as well as 7. The constraint is now `~7.0 || ^8.0`.
+
 The format of the file is based on [Keep a Changelog](http://keepachangelog.com/) and this library adheres to [Semantic Versioning](http://semver.org/) as mentioned in the [README.md][readme] file.
 
 ## [ [6.2.1](https://github.com/infobip/infobip-api-php-client/releases/tag/6.2.0) ] - 2025-01-24
